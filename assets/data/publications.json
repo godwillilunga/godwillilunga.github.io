@@ -173,7 +173,8 @@
    "doi": "10.1016/j.procs.2025.03.086",
    "citations": 9,
    "links": {
-    "doi": "https://doi.org/10.1016/j.procs.2025.03.086"
+    "doi": "https://doi.org/10.1016/j.procs.2025.03.086",
+    "pdf": "https://www.sciencedirect.com/science/article/pii/S1877050925008233/pdf"
    },
    "source": "openalex"
   },
@@ -346,5 +347,5 @@
    "source": "openalex"
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
