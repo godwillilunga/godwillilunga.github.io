@@ -11,7 +11,7 @@
   {
    "year": 2026,
    "date": "2026-11-05",
-   "type": "preprint",
+   "type": "other",
    "title": "Cross-protective potential of Zaire ebolavirus-targeted vaccines against Bundibugyo virus: search strategies and review methods",
    "authors": [
     "Godwill W.K. Ilunga"
@@ -269,7 +269,7 @@
   {
    "year": 2025,
    "date": "2025-01-01",
-   "type": "preprint",
+   "type": "other",
    "title": "Applications of Advanced Statistical Learning for detection, prediction and Diagnosis/Prognosis in Communicable and Non-communicable Diseases: A Scoping Review",
    "authors": [
     "Godwill W.K. Ilunga"
@@ -349,5 +349,5 @@
    "source": "openalex"
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-21"
 }
